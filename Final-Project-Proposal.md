@@ -1,10 +1,10 @@
 Concept:   
-In conjunction with my final for Practicum class, I will write a program that captures still images from a webcam either at an interval or based on motion feedback. The images will be captured into an array and drawn to the Processing sketch randomly. The Processing sketch will be projected. 
+In conjunction with my final for Practicum class, I will write a program that captures still images from a webcam either at an interval. The images will be captured into an array and drawn to the Processing sketch randomly. The Processing sketch will be projected. 
 
 What I already know:   
 -How to capture and display video  
 -How to use a timer() and saveFrame() to save a still image from the video at a certain interval  
--How to display PImage  randomly from a PImage [array]  
+-How to display PImages randomly from a PImage [array]  
 
 
 What I need to know:    
