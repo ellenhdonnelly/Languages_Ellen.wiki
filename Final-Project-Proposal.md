@@ -1,20 +1,19 @@
-Concept:   
-A program that records still images of users at an interval, saves them to a folder, and then displays random images from this folder. Display will look like mac's Photobooth app. When user presses mouse, the "picture" they just took of themselves will display someone else's face.
-A little like James Coupe's 2014 project "Swarm", the projected images are meant to disorient viewer, as they will think they should be seeing themselves, but will be seeing someone else. 
+Scratch everything before! New project! Starting over!
 
-What I already know:   
--How to capture and display video  
--How to use a timer() and saveFrame() to save a still image from the video at a certain interval  
--How to display PImages randomly from a PImage [array]  
+My program will use text from my installation in the DDA Gallery, a poem titled "Meditation for People Who Smell Sulfur" and the brightness control to reveal an ever changing combination of the phrase "meditation for people" with about 60 endings (such as "meditation for people who smell suflur"). 
+A mouseclick will post the current screen to twitter. 
 
-What I need to know:    
--more about using timers with event functions
--How to change the file format of saveFrame() output to be more sequential, so that a PImage [array] will work.  
- *Without parameters, saveFrame() saves images as screen-0051.tif, screen-0102.tif, screen-0153.tif, or some other strange formula, based on how long the timer is. 
--How to continuously update amount of images in PImage [array]   
+What I already know:
+How to post current screen to twitter!
+How to use brightness control and mouseX, mouseY to reveal certain portions of the screen
 
-Schedule:    
-By Nov 29 - Figure out how to display from constantly updating folder of images.  
-By Dec 7 - Have it ready to install.
+What I need to know:
+scroll 60 lines of text, or fill them in randomly.  I want the words to take up the whole screen.  might also just use images of text. 
+
+Schedule:
+Do all this by Wednesday Dec 13
+
+
+
 
 
