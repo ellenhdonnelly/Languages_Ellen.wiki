@@ -10,3 +10,6 @@ View tweets from processing:
 
 Please ignore how many tabs I have open in this screenshot. 
 Used "simpletweet" library and "post image" example.  Set up new twitter for project and posted images (images are the code provided). Now just have to make it look like I want it to look!
+
+
+Getting Closer
